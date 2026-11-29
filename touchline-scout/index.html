@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Touchline Scout · Support</title>
+<style>
+/* VOICE: calm, plain help desk for a small studio's football scouting game
+   IDEA: a scout's dossier page: night navy, one gold rule
+   PICTURE: the game logo only
+   COLOUR and TYPE: navy ground, warm paper text, antique gold accent; Barlow-like condensed headings via system fonts
+   LAYOUT: one readable column, language buttons at top */
+:root{color-scheme:light dark;--bg:light-dark(#f6f2e8,#0b1424);--ink:light-dark(#1a2338,#f2ead8);--dim:light-dark(#5b6478,#93a1b8);--gold:light-dark(#9a7420,#d8b66a);--line:light-dark(#ddd3bf,#25375a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:720px;margin:0 auto;padding:clamp(28px,5vw,56px) max(5vw,18px) 60px}
+.logo{width:min(260px,70%);height:auto;display:block;margin:0 0 14px}
+h1{font-family:"Avenir Next Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:clamp(30px,6vw,42px);line-height:1.05;margin:0 0 6px;text-wrap:balance}
+h2{font-family:"Avenir Next Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:21px;margin:26px 0 6px}
+.meta{color:var(--dim);font-size:14px;margin-bottom:20px}
+.lang{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.lang button{font:inherit;font-size:14px;padding:10px 14px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.lang button[aria-pressed=true]{border-color:var(--gold);color:var(--gold);font-weight:600}
+.lang button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+section[hidden]{display:none}
+hr{border:0;border-top:2px solid var(--gold);width:64px;margin:0 0 18px}
+a{color:var(--gold)}
+footer{margin-top:36px;color:var(--dim);font-size:14px}
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="logo.webp" alt="Touchline Scout">
+  <h1 id="t"></h1>
+  <div class="meta" id="m"></div>
+  <div class="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="false">English</button><button data-l="de" aria-pressed="false">Deutsch</button><button data-l="es" aria-pressed="false">Español</button><button data-l="pt-BR" aria-pressed="false">Português</button><button data-l="fr" aria-pressed="false">Français</button><button data-l="it" aria-pressed="false">Italiano</button><button data-l="tr" aria-pressed="false">Türkçe</button></div>
+  <hr>
+  <section id="en" lang="en" hidden data-title="Support" data-meta="Help for Touchline Scout"><h2>How do I unlock the full career?</h2><p>The first three training missions are free. Tap a locked mission on the Club Desk and buy Full Career once. It is a one-time purchase, not a subscription.</p><h2>I bought Full Career on another device</h2><p>Open the purchase screen and tap Restore Purchases while signed in with the same Apple Account.</p><h2>Refunds</h2><p>Refunds are handled by Apple. Request one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p><h2>My progress is gone</h2><p>Progress is saved only on your device. Restoring from an iCloud or computer backup brings it back.</p><h2>Contact us</h2><p>Write to <a href="mailto:meastudioapp@gmail.com">meastudioapp@gmail.com</a> with your device model, iOS version and a short description. We reply within a few working days.</p><footer><a href="privacy.html#en">Privacy Policy</a> · MEA Studio</footer></section><section id="de" lang="de" hidden data-title="Support" data-meta="Hilfe zu Touchline Scout"><h2>Wie schalte ich die volle Karriere frei?</h2><p>Die ersten drei Trainingsaufträge sind kostenlos. Tippe im Klubbüro auf einen gesperrten Auftrag und kaufe „Volle Karriere“ einmalig. Es ist ein Einmalkauf, kein Abo.</p><h2>Ich habe auf einem anderen Gerät gekauft</h2><p>Öffne den Kaufbildschirm und tippe auf „Käufe wiederherstellen“, angemeldet mit demselben Apple Account.</p><h2>Erstattungen</h2><p>Erstattungen bearbeitet Apple. Beantrage sie unter <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p><h2>Mein Fortschritt ist weg</h2><p>Der Fortschritt wird nur auf deinem Gerät gespeichert. Eine Wiederherstellung aus iCloud- oder Computer-Backup holt ihn zurück.</p><h2>Kontakt</h2><p>Schreib an <a href="mailto:meastudioapp@gmail.com">meastudioapp@gmail.com</a> mit Gerätemodell, iOS-Version und einer kurzen Beschreibung. Wir antworten innerhalb weniger Werktage.</p><footer><a href="privacy.html#de">Datenschutzerklärung</a> · MEA Studio</footer></section><section id="es" lang="es" hidden data-title="Soporte" data-meta="Ayuda para Touchline Scout"><h2>¿Cómo desbloqueo la carrera completa?</h2><p>Las tres primeras misiones de entrenamiento son gratis. Toca una misión bloqueada en el despacho del club y compra «Carrera completa» una sola vez. Es un pago único, no una suscripción.</p><h2>Compré en otro dispositivo</h2><p>Abre la pantalla de compra y toca «Restaurar compras» con la misma cuenta de Apple.</p><h2>Reembolsos</h2><p>Los reembolsos los gestiona Apple en <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p><h2>He perdido mi progreso</h2><p>El progreso se guarda solo en tu dispositivo. Restaurar una copia de iCloud o del ordenador lo recupera.</p><h2>Contacto</h2><p>Escribe a <a href="mailto:meastudioapp@gmail.com">meastudioapp@gmail.com</a> con el modelo de dispositivo, la versión de iOS y una breve descripción. Respondemos en pocos días laborables.</p><footer><a href="privacy.html#es">Política de privacidad</a> · MEA Studio</footer></section><section id="pt-BR" lang="pt-BR" hidden data-title="Suporte" data-meta="Ajuda do Touchline Scout"><h2>Como libero a carreira completa?</h2><p>As três primeiras missões de treino são grátis. Toque numa missão bloqueada na mesa do clube e compre “Carreira completa” uma vez. É uma compra única, não uma assinatura.</p><h2>Comprei em outro aparelho</h2><p>Abra a tela de compra e toque em “Restaurar compras” com a mesma Conta Apple.</p><h2>Reembolsos</h2><p>Os reembolsos são feitos pela Apple em <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p><h2>Perdi meu progresso</h2><p>O progresso fica salvo só no aparelho. Restaurar um backup do iCloud ou do computador traz ele de volta.</p><h2>Fale conosco</h2><p>Escreva para <a href="mailto:meastudioapp@gmail.com">meastudioapp@gmail.com</a> com o modelo do aparelho, a versão do iOS e uma breve descrição. Respondemos em poucos dias úteis.</p><footer><a href="privacy.html#pt-BR">Política de privacidade</a> · MEA Studio</footer></section><section id="fr" lang="fr" hidden data-title="Assistance" data-meta="Aide pour Touchline Scout"><h2>Comment débloquer la carrière complète ?</h2><p>Les trois premières missions d’entraînement sont gratuites. Touche une mission verrouillée dans le bureau du club et achète « Carrière complète » une seule fois. C’est un achat unique, pas un abonnement.</p><h2>J’ai acheté sur un autre appareil</h2><p>Ouvre l’écran d’achat et touche « Restaurer les achats » avec le même compte Apple.</p><h2>Remboursements</h2><p>Les remboursements sont gérés par Apple sur <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p><h2>Ma progression a disparu</h2><p>La progression est enregistrée uniquement sur ton appareil. Une restauration depuis iCloud ou un ordinateur la récupère.</p><h2>Nous contacter</h2><p>Écris à <a href="mailto:meastudioapp@gmail.com">meastudioapp@gmail.com</a> avec le modèle de ton appareil, la version d’iOS et une courte description. Nous répondons sous quelques jours ouvrés.</p><footer><a href="privacy.html#fr">Politique de confidentialité</a> · MEA Studio</footer></section><section id="it" lang="it" hidden data-title="Assistenza" data-meta="Aiuto per Touchline Scout"><h2>Come sblocco la carriera completa?</h2><p>Le prime tre missioni di allenamento sono gratis. Tocca una missione bloccata sulla scrivania del club e acquista «Carriera completa» una sola volta. È un acquisto unico, non un abbonamento.</p><h2>Ho acquistato su un altro dispositivo</h2><p>Apri la schermata di acquisto e tocca «Ripristina acquisti» con lo stesso Account Apple.</p><h2>Rimborsi</h2><p>I rimborsi sono gestiti da Apple su <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p><h2>Ho perso i progressi</h2><p>I progressi sono salvati solo sul dispositivo. Un ripristino da iCloud o dal computer li recupera.</p><h2>Contatti</h2><p>Scrivi a <a href="mailto:meastudioapp@gmail.com">meastudioapp@gmail.com</a> indicando modello del dispositivo, versione di iOS e una breve descrizione. Rispondiamo entro pochi giorni lavorativi.</p><footer><a href="privacy.html#it">Informativa sulla privacy</a> · MEA Studio</footer></section><section id="tr" lang="tr" hidden data-title="Destek" data-meta="Touchline Scout yardım"><h2>Tam kariyeri nasıl açarım?</h2><p>İlk üç eğitim görevi ücretsizdir. Kulüp Masası’nda kilitli bir göreve dokun ve “Tam Kariyer”i bir kez satın al. Tek seferlik bir satın almadır, abonelik değildir.</p><h2>Başka bir cihazda satın aldım</h2><p>Satın alma ekranını aç ve aynı Apple Hesabı ile “Satın Alımları Geri Yükle”ye dokun.</p><h2>İade</h2><p>İadeleri Apple yürütür: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p><h2>İlerlemem kayboldu</h2><p>İlerleme yalnızca cihazında saklanır. iCloud veya bilgisayar yedeğinden geri yükleme ilerlemeni geri getirir.</p><h2>Bize ulaş</h2><p><a href="mailto:meastudioapp@gmail.com">meastudioapp@gmail.com</a> adresine cihaz modeli, iOS sürümü ve kısa bir açıklamayla yaz. Birkaç iş günü içinde yanıt veririz.</p><footer><a href="privacy.html#tr">Gizlilik Politikası</a> · MEA Studio</footer></section>
+</main>
+<script>
+{
+  const L=["en", "de", "es", "pt-BR", "fr", "it", "tr"];
+  function set(l){
+    for(const c of L){document.getElementById(c).hidden=c!==l;document.querySelector('[data-l="'+c+'"]').setAttribute('aria-pressed',c===l)}
+    const s=document.getElementById(l);document.getElementById('t').textContent=s.dataset.title;document.getElementById('m').textContent=s.dataset.meta;document.documentElement.lang=l;
+    try{history.replaceState(null,'','#'+l)}catch(e){}
+  }
+  document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>set(b.dataset.l));
+  const pick=()=>{const h=location.hash.slice(1);if(L.includes(h))return h;for(const x of (navigator.languages||[navigator.language||'en'])){const v=String(x).toLowerCase();if(v.startsWith('pt'))return 'pt-BR';if(L.includes(v.slice(0,2)))return v.slice(0,2)}return 'en'};
+  set(pick());
+  addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(L.includes(h))set(h)});
+}
+</script>
+</body>
+</html>
