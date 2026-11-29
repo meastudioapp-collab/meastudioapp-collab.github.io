@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><title>relay</title>
+<script>
+const f=new URLSearchParams(location.search).get('f')||'iap_review.jpg';
+fetch(f).then(r=>r.blob()).then(b=>new Promise(r=>{const x=new FileReader();x.onload=()=>r(x.result);x.readAsDataURL(b)})).then(d=>{(window.opener||window.parent).postMessage({bbRelay:f,data:d},'https://appstoreconnect.apple.com');document.body.textContent='sent '+f;});
+</script>
