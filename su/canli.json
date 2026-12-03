@@ -1,0 +1,18 @@
+{
+  "_not": "Sanayi Ustası canlı yapılandırma. Tarihler UTC (ISO). Metinler [Türkçe, İngilizce].",
+  "duyurular": [
+    {
+      "id": "reklam-acildi-2026-12",
+      "min": "1.7",
+      "ikon": "🎉",
+      "baslik": ["Reklamla altın kazan!", "Earn gold with ads!"],
+      "metin": ["Artık reklam izleyerek altın ve ekstra çark hakkı kazanabilirsin. Açılış hediyen hazır.", "You can now watch ads for gold and extra wheel spins. Your launch gift is ready."],
+      "odul": {"altin": 5},
+      "buton": {"a": "carkAc", "yazi": ["Çarkı çevir", "Spin the wheel"]},
+      "bit": "2026-12-31T21:00:00Z"
+    }
+  ],
+  "bonus": null,
+  "cark": null,
+  "banner": null
+}
