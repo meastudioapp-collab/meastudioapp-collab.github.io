@@ -2,13 +2,42 @@
   "_not": "Sanayi Ustası canlı yapılandırma. Tarihler UTC (ISO). Metinler [Türkçe, İngilizce].",
   "duyurular": [
     {
+      "id": "iyi-geceler-2026-12-03",
+      "min": "1.7",
+      "ikon": "🌙",
+      "baslik": [
+        "İyi geceler usta!",
+        "Good night, master!"
+      ],
+      "metin": [
+        "İyi geceler diyenin yok diye üzülme, Mert ustan sana iyi geceler diler :) Yarın atölyede görüşürüz.",
+        "No one to say good night? Don't be sad, Mert the master wishes you a good night :) See you at the workshop tomorrow."
+      ],
+      "bas": "2026-12-03T19:00:00Z",
+      "bit": "2026-12-04T03:00:00Z"
+    },
+    {
       "id": "reklam-acildi-2026-12",
       "min": "1.7",
       "ikon": "🎉",
-      "baslik": ["Reklamla altın kazan!", "Earn gold with ads!"],
-      "metin": ["Artık reklam izleyerek altın ve ekstra çark hakkı kazanabilirsin. Açılış hediyen hazır.", "You can now watch ads for gold and extra wheel spins. Your launch gift is ready."],
-      "odul": {"altin": 5},
-      "buton": {"a": "carkAc", "yazi": ["Çarkı çevir", "Spin the wheel"]},
+      "baslik": [
+        "Reklamla altın kazan!",
+        "Earn gold with ads!"
+      ],
+      "metin": [
+        "Artık reklam izleyerek altın ve ekstra çark hakkı kazanabilirsin. Açılış hediyen hazır.",
+        "You can now watch ads for gold and extra wheel spins. Your launch gift is ready."
+      ],
+      "odul": {
+        "altin": 5
+      },
+      "buton": {
+        "a": "carkAc",
+        "yazi": [
+          "Çarkı çevir",
+          "Spin the wheel"
+        ]
+      },
       "bit": "2026-12-31T21:00:00Z"
     }
   ],
