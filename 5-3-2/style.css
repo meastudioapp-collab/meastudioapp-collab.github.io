@@ -1,0 +1,30 @@
+@font-face{font-family:"Barlow Condensed";font-weight:700;font-display:swap;src:url(fonts/BarlowCondensed-latin-ext-60204d.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F}
+@font-face{font-family:"Barlow Condensed";font-weight:700;font-display:swap;src:url(fonts/BarlowCondensed-latin-054cc2.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F}
+:root{color-scheme:light dark;--bg:#f6f7f9;--fg:#16203a;--soft:#55607a;--line:#dbdfe8;--link:#0b6b48;--card:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#0d172d;--fg:#eef1f7;--soft:#a5b0c8;--line:#26345a;--link:#5fdcab;--card:#16223f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:42rem;margin:0 auto;padding:0 20px}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible{outline:3px solid #f2c75c;outline-offset:3px;border-radius:4px}
+header{background:#0a1429;color:#fff}
+.brand{display:flex;align-items:center;justify-content:space-between;padding:20px 0 12px}
+.brand span{font:700 2.6rem/1 "Barlow Condensed",sans-serif}
+.brand svg{height:64px;fill:#f2c75c}
+.pages{display:flex;gap:24px}
+.pages a{color:#c3ccdf;text-decoration:none;padding:10px 0;border-bottom:3px solid transparent}
+.pages a[aria-current]{color:#fff;border-color:#f2c75c}
+h1,h2{font-family:"Barlow Condensed",sans-serif;font-weight:700;line-height:1.15;text-wrap:balance}
+h1{font-size:2.3rem;margin:36px 0 6px}
+h2{font-size:1.45rem;margin:32px 0 6px}
+p{margin:0 0 10px}
+.date,.addr{color:var(--soft);font-size:.92rem}
+.lead{font-size:1.15rem;margin-top:12px}
+.contact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:22px 0 8px}
+.contact p:last-child{margin:0}
+.btn{display:inline-block;background:#f2c75c;color:#0a1429;font-weight:600;text-decoration:none;padding:12px 22px;border-radius:10px;margin-bottom:8px}
+.addr{overflow-wrap:anywhere;user-select:all}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 36px;color:var(--soft);font-size:.92rem}
+.langs{display:flex;flex-wrap:wrap;gap:4px 18px;margin-bottom:10px}
+.langs a{padding:8px 0;color:var(--soft)}
+.langs a[aria-current]{color:var(--fg);font-weight:600;text-decoration:none}
